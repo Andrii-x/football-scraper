@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+crawl4ai/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Streamlit
+.streamlit/
+
+# Output files (не пушимо скрейпнуті дані)
+output/*.md
+output/*.csv
+output/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
